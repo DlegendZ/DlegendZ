@@ -7,7 +7,7 @@
 <img src="assets/h-projects.svg" width="100%" alt="Latest Projects"/>
 
 <a href="https://github.com/aera-scm/aera-be"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/aera-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/aera-light.svg"><img src="assets/aera-light.svg" width="49%" alt="AERA — agentic AI for supply chain exceptions into SAP S/4HANA"/></picture></a>
-<a href="https://github.com/DlegendZ/Velox"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/velox-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/velox-light.svg"><img src="assets/velox-light.svg" width="49%" alt="Velox — 3D browser racing game with online multiplayer"/></picture></a>
+<a href="https://racer-red.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/minato-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/minato-light.svg"><img src="assets/minato-light.svg" width="49%" alt="Minato Grand Prix — neon street racing in the browser, online for up to eight players"/></picture></a>
 <a href="https://github.com/DlegendZ/Alexa"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/alexa-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/alexa-light.svg"><img src="assets/alexa-light.svg" width="49%" alt="Alexa — local-first AI agent"/></picture></a>
 <a href="https://github.com/DlegendZ/Waypoint"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/waypoint-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/waypoint-light.svg"><img src="assets/waypoint-light.svg" width="49%" alt="Waypoint — real-time delivery tracking platform"/></picture></a>
 
